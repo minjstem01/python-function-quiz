@@ -1,36 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 초보자를 위한 파이썬 코딩 학습 · 함수
 
-## Getting Started
+`def`부터 `return`, SWAP, 디폴트 매개변수까지 눈으로 보며 배우는 파이썬 함수 학습 웹사이트입니다.
 
-First, run the development server:
+> 이공계를위한코딩기초 기말 과제
+
+## 주요 기능
+
+- **함수 설명**: 함수 정의(`def`), 매개변수와 인자, 반환값(`return`), 값 교환(SWAP), 디폴트 매개변수 개념을 단계별로 학습합니다.
+- **애니메이션**: 코드 실행 흐름과 변수 상태 변화를 시각적인 애니메이션으로 확인할 수 있습니다.
+- **객관식 퀴즈**: 학습한 내용을 바탕으로 파이썬 함수 객관식 퀴즈를 풀고 즉시 피드백을 받습니다.
+- **구글 시트 기록**: 퀴즈 풀이 결과를 구글 시트에 자동으로 기록합니다.
+
+## 내 컴퓨터에서 실행하는 법
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+실행 후 브라우저에서 [http://localhost:3000](http://localhost:3000) 으로 접속합니다.
